@@ -483,6 +483,12 @@ function fillFilters()
     //filter.complexTerms.push(buildComplexTermsFilter(['soldat'], ['Norman', 'Roman', 'cowboy', 'indian', 'native', 'medieval', 'middle', 'castle', 'knight', 'ritter', 'Karl May', 'catapult', 'viking', 'gaul', 'romain', 'chevalier', 'toy', 'Spielzeug']));
     _filters[filter.searchName] = filter;
 
+    // Mounted cowboys and indians // worldwide // (cowboy,cowboys,indian,indians) (mounted,rider,riding,riders,horseback,horse,horses) -(britains,timpo,playmobil,fisher,lego,hartland,johnny) -(lead,tin,metal,cast,plush,japan,statue,id3)
+    // Frontiersmen // worldwide // (frontiersman,frontiersmen,trapper,trappers) -(mtg,magic,lodge,hat,matchbox,d&d,plush,jurassic,foil,playmobil,star wars,lego,mirkwood,keeper,prufinesse,metal,tmnt,song,daylight) -(,folk,troll,flyer,wheels,warhammer,mattel,tonka,id4) // nobleknightgames
+    // Marx Robin Hood // worldwide // (marx) ("richard greene","richard green","robin hood") -(groucho,"wind up","local theater",playpeople,"johnny west") // strau_sean,obsessed-records-us,artifact37
+    // Marx knights // worldwide // (marx,goldmarx,plastimarx) (prince,valiant,knight,knights) -(odin,sir,noble,armor,armour,charming,playpeople) -(erik,"johnny west","best of the west","blue knight",timpo,crescent,"1:6",12,"id-5")
+    // Marx frontiersmen // worldwide // marx (frontiersmen,frontiersman,pioneer,pioneers,trapper,trappers,boonesboro,boonesborough,crockett) -(cxr,"johnny west","john west",express,"id-18") // alamo3636,echofive5,burkett,mutato2,littletoymaker,ket0,gtohall,videospielladen
+    // Marx horses // worldwide // marx (horse,horses,pony,ponies,ox,oxen) -("johnny west","best of the west","1/6",sir,gabriel,marvel,victor,valor,thundercolt,thunderbolt,armor,"id-19") // abcdvdvideo,primetimepics,mrpoisonfrog,fairmont_ss,uslui_x10v26y,disanddatca,lampwick3,grapeview-2007,redrn,the-tarot-studio
     // Marx zorro // worldwide //marx (zorro) -(johnny,apollo,marvel,dc,gabriel,bootleg,miniatures,"no marx",7",1/6)
     // Britains swoppet knights // worldwide //(britains,britain's) (swoppet,swoppets,rose,roses,15th,1450,1451,1452,1453) (knight,knights) -(lead,timpo)
     // DZI knights // worldwide // (soviet,ussr,dzi,dfi,donetsk) (knight,knights) -(chess,metal,tin,su,mig,1/72)
